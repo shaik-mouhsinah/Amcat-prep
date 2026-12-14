@@ -51,9 +51,9 @@ rotate 2 steps to the right: [3,99,-1,-100]
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.8 MB  
-**Submitted:** 2026-12-14T13:59:36.055Z  
+**Runtime:** 5 ms (beats 98.70%)  
+**Memory:** 268 MB (beats 81.37%)  
+**Submitted:** 2026-12-14T13:59:45.675Z  
 
 ```java
 
