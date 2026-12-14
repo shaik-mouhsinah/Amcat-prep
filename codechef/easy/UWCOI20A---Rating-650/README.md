@@ -39,7 +39,7 @@ Output
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T06:43:38.073Z  
+**Submitted:** 2026-12-14T06:43:49.099Z  
 
 ```java
 
